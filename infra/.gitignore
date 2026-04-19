@@ -1,0 +1,12 @@
+# Directorio de providers y plugins (generado por terraform init)
+.terraform/
+
+# Archivos de estado (pueden contener secretos)
+*.tfstate
+*.tfstate.backup
+
+# Variables con secretos
+*.tfvars
+
+# Archivos de plan
+*.tfplan
