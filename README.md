@@ -20,3 +20,9 @@
 10- Genera un plan
 11- Aplica la infraestructura
  
+
+
+Ejecutar en carpeta infra:
+terraform init
+terraform plan
+terraform apply
